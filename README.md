@@ -2,13 +2,26 @@
 
 فونت پیکسلی فارسی و دری با حروف چسبیده (شکل‌های اول، وسط، آخر و تنها از راه OpenType).
 
+**صفحهٔ معرفی و امتحان:** https://laal-community.github.io/laal-pixel/
+
+![نمونه](specimen.png)
+
+## استفاده در وب
+```css
+@font-face {
+  font-family: "Laal Pixel";
+  src: url("https://cdn.jsdelivr.net/gh/Laal-Community/laal-pixel@v0.1.0/fonts/LaalPixel-Regular.woff2") format("woff2");
+}
+```
+اندازه را ۱۲ پیکسل یا مضربش بگذارید.
+
 - شبکهٔ ۱۲ پیکسل؛ تیز در ۱۲، ۲۴، ۳۶ و ۴۸ پیکسل
 - ۳۲ حرف فارسی + أ ؤ ئ ء ة ۀ، همزهٔ روی «ه»، ك و ي عربی، اعداد فارسی، ، ؛ ؟ ! . : - « » ( )
 - مجوز: SIL Open Font License 1.1
 
 ## ساخت
 ```
-pip install fonttools
+pip install fonttools brotli
 python3 build.py        # fonts/LaalPixel-Regular.ttf
 python3 specimen.py     # specimen.png
 ```

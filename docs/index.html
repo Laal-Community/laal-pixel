@@ -1,0 +1,17 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لعل پیکسل</title>
+<style>
+@font-face{font-family:"Laal Pixel";src:url(LaalPixel-Regular.ttf)}
+body{margin:0;background:#161426;color:#f4ecdc;font-family:"Laal Pixel";-webkit-font-smoothing:none;font-smooth:never;padding:24px}
+h1{color:#d63048;font-size:96px;font-weight:normal;margin:0 0 8px}
+textarea{width:100%;min-height:120px;background:#221f38;color:#f4ecdc;border:0;padding:12px;font:24px/1.5 "Laal Pixel";box-sizing:border-box}
+.s12{font-size:12px}.s24{font-size:24px}.s36{font-size:36px}.s48{font-size:48px}
+label{font-size:24px}p{margin:8px 0}
+</style></head><body>
+<h1>لعل پیکسل</h1>
+<p class="s24">فونت پیکسلی فارسی و دری، شبکهٔ ۱۲ پیکسل. فقط در اندازه‌های ۱۲، ۲۴، ۳۶ و ۴۸ پیکسل کاملاً تیز است.</p>
+<textarea id="t">سلام دنیا! بچه‌ها، کتاب فارسی بخوانید.</textarea>
+<p class="s12" data-o></p><p class="s24" data-o></p><p class="s36" data-o></p><p class="s48" data-o></p>
+<p class="s24"><a style="color:#d63048" href="LaalPixel-Regular.ttf" download>دانلود فونت</a></p>
+<script>const t=document.getElementById('t'),o=document.querySelectorAll('[data-o]');const u=()=>o.forEach(e=>e.textContent=t.value);t.oninput=u;u();</script>
+</body></html>

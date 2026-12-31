@@ -1,0 +1,8 @@
+sources:
+  - LaalPixel-Regular.ufo
+familyName: "Laal Pixel"
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildWebfont: true
+outputDir: "../fonts"

@@ -1,0 +1,35 @@
+name: Build and QA
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: pip install -r requirements.txt
+      - name: Regenerate UFO from bitmap sources
+        run: python sources/build_ufo.py && git diff --stat -- sources/LaalPixel-Regular.ufo
+      - name: Build fonts (gftools builder)
+        run: gftools builder sources/config.yaml
+      - name: Fontspector (googlefonts profile)
+        run: |
+          curl -sL https://github.com/fonttools/fontspector/releases/download/fontspector-v1.9.3/fontspector-1.9.3-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          FS=$(find . -name fontspector -type f -perm -u+x | head -1)
+          $FS --profile googlefonts --ghmarkdown report.md --html report.html fonts/ttf/*.ttf || true
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fonts-and-report
+          path: |
+            fonts
+            report.md
+            report.html

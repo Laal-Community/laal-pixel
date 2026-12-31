@@ -4,8 +4,11 @@ from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from glyphs import SK, LETTERS, MARKS
+from latin import LATIN
+for _ch, _rows in LATIN.items():
+    MARKS.setdefault(ord(_ch), _rows)
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 PX = 100            # font units per pixel
 UPM = 12 * PX       # 12-pixel em
 BASE_ROW = 8        # row sitting on the baseline

@@ -76,6 +76,7 @@ def main():
     glyphs["space"] = TTGlyphPen(None).glyph(); metrics["space"] = (3 * PX, 0); cmap[0x20] = "space"
     glyphs["uni200C"] = TTGlyphPen(None).glyph(); metrics["uni200C"] = (0, 0); cmap[0x200C] = "uni200C"
     cmap[0xA0] = "space"
+    glyphs["uni200D"] = TTGlyphPen(None).glyph(); metrics["uni200D"] = (0, 0); cmap[0x200D] = "uni200D"; order.append("uni200D")
 
     features = {"isol": [], "init": [], "medi": [], "fina": []}
     for cp, forms in LETTERS.items():
@@ -128,7 +129,8 @@ def main():
     fb.setupOS2(sTypoAscender=900, sTypoDescender=-300, sTypoLineGap=200,
                 usWinAscent=1000, usWinDescent=300, fsType=0, achVendID="LAAL")
     fb.setupPost()
-    fb.setupHead(unitsPerEm=UPM, fontRevision=float(VERSION.rsplit(".", 1)[0]))
+    from fontTools.misc.timeTools import timestampNow
+    fb.setupHead(unitsPerEm=UPM, created=timestampNow(), modified=timestampNow(), fontRevision=float(VERSION.rsplit(".", 1)[0]))
 
     fea = ["languagesystem DFLT dflt;", "languagesystem arab dflt;"]
     for feat, pairs in features.items():
@@ -136,12 +138,16 @@ def main():
             fea.append(f"feature {feat} {{")
             fea += [f"  sub {a} by {b};" for a, b in pairs]
             fea.append(f"}} {feat};")
-    bases = [n for n in order if n not in (".notdef", "uni0654", "uni200C")]
+    bases = [n for n in order if n not in (".notdef", "uni0654", "uni200C", "uni200D")]
     fea.append("table GDEF { GlyphClassDef [%s], , [uni0654], ; } GDEF;" % " ".join(bases))
     addOpenTypeFeaturesFromString(fb.font, "\n".join(fea))
 
     os.makedirs("fonts", exist_ok=True)
     fb.save("fonts/LaalPixel-Regular.ttf")
+    try:
+        fb.font.flavor = "woff2"; fb.font.save("fonts/LaalPixel-Regular.woff2")
+    except Exception as e:
+        print("woff2 skipped:", e)
     print("glyphs:", len(order), "chars:", len(cmap))
 
 

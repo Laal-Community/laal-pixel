@@ -106,3 +106,10 @@ feature fina {
     sub uni0629 by uni0629.fina;
     sub uni06C0 by uni06C0.fina;
 } fina;
+
+@SoftDotted = [i j];
+@Dotless = [dotlessi uni0237];
+@TopMarks = [uni0300 uni0301 uni0302 uni0303 uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
+feature ccmp {
+    sub @SoftDotted' @TopMarks by @Dotless;
+} ccmp;

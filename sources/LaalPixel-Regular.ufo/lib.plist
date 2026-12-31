@@ -274,6 +274,20 @@
       <string>hbar</string>
       <string>Lslash</string>
       <string>lslash</string>
+      <string>Eng</string>
+      <string>eng</string>
+      <string>Tbar</string>
+      <string>tbar</string>
+      <string>uni01B7</string>
+      <string>uni0292</string>
+      <string>uni01E4</string>
+      <string>uni01E5</string>
+      <string>Ldot</string>
+      <string>ldot</string>
+      <string>IJ</string>
+      <string>ij</string>
+      <string>longs</string>
+      <string>uni02BB</string>
       <string>Agrave</string>
       <string>Aacute</string>
       <string>Acircumflex</string>
@@ -407,6 +421,50 @@
       <string>uni0219</string>
       <string>uni021A</string>
       <string>uni021B</string>
+      <string>Ebreve</string>
+      <string>ebreve</string>
+      <string>Ibreve</string>
+      <string>ibreve</string>
+      <string>Obreve</string>
+      <string>obreve</string>
+      <string>Omacron</string>
+      <string>omacron</string>
+      <string>Ubreve</string>
+      <string>ubreve</string>
+      <string>Oslashacute</string>
+      <string>oslashacute</string>
+      <string>Gcaron</string>
+      <string>gcaron</string>
+      <string>uni01E8</string>
+      <string>uni01E9</string>
+      <string>uni021E</string>
+      <string>uni021F</string>
+      <string>uni01CD</string>
+      <string>uni01CE</string>
+      <string>uni01D3</string>
+      <string>uni01D4</string>
+      <string>Scircumflex</string>
+      <string>scircumflex</string>
+      <string>uni0162</string>
+      <string>uni0163</string>
+      <string>uni0156</string>
+      <string>uni0157</string>
+      <string>uni01EE</string>
+      <string>uni01EF</string>
+      <string>uni1EBC</string>
+      <string>uni1EBD</string>
+      <string>Itilde</string>
+      <string>itilde</string>
+      <string>Utilde</string>
+      <string>utilde</string>
+      <string>Gcircumflex</string>
+      <string>gcircumflex</string>
+      <string>Hcircumflex</string>
+      <string>hcircumflex</string>
+      <string>Jcircumflex</string>
+      <string>jcircumflex</string>
+      <string>Ccircumflex</string>
+      <string>ccircumflex</string>
       <string>uni1E80</string>
       <string>uni1E81</string>
       <string>uni1E82</string>
@@ -416,6 +474,7 @@
       <string>uni1EF2</string>
       <string>uni1EF3</string>
       <string>dcaron</string>
+      <string>Lcaron</string>
       <string>lcaron</string>
       <string>tcaron</string>
       <string>cent</string>
@@ -445,6 +504,9 @@
       <string>bullet</string>
       <string>ellipsis</string>
       <string>guilsinglleft</string>
+      <string>uni2028</string>
+      <string>uni2029</string>
+      <string>uni25CC</string>
       <string>guilsinglright</string>
       <string>ordfeminine</string>
       <string>ordmasculine</string>
@@ -510,6 +572,8 @@
       <string>base</string>
       <key>Ccedilla</key>
       <string>base</string>
+      <key>Ccircumflex</key>
+      <string>base</string>
       <key>Cdotaccent</key>
       <string>base</string>
       <key>D</key>
@@ -521,6 +585,8 @@
       <key>E</key>
       <string>base</string>
       <key>Eacute</key>
+      <string>base</string>
+      <key>Ebreve</key>
       <string>base</string>
       <key>Ecaron</key>
       <string>base</string>
@@ -534,6 +600,8 @@
       <string>base</string>
       <key>Emacron</key>
       <string>base</string>
+      <key>Eng</key>
+      <string>base</string>
       <key>Eogonek</key>
       <string>base</string>
       <key>Eth</key>
@@ -546,15 +614,25 @@
       <string>base</string>
       <key>Gbreve</key>
       <string>base</string>
+      <key>Gcaron</key>
+      <string>base</string>
+      <key>Gcircumflex</key>
+      <string>base</string>
       <key>Gdotaccent</key>
       <string>base</string>
       <key>H</key>
       <string>base</string>
       <key>Hbar</key>
       <string>base</string>
+      <key>Hcircumflex</key>
+      <string>base</string>
       <key>I</key>
       <string>base</string>
+      <key>IJ</key>
+      <string>base</string>
       <key>Iacute</key>
+      <string>base</string>
+      <key>Ibreve</key>
       <string>base</string>
       <key>Icircumflex</key>
       <string>base</string>
@@ -568,13 +646,21 @@
       <string>base</string>
       <key>Iogonek</key>
       <string>base</string>
+      <key>Itilde</key>
+      <string>base</string>
       <key>J</key>
+      <string>base</string>
+      <key>Jcircumflex</key>
       <string>base</string>
       <key>K</key>
       <string>base</string>
       <key>L</key>
       <string>base</string>
       <key>Lacute</key>
+      <string>base</string>
+      <key>Lcaron</key>
+      <string>base</string>
+      <key>Ldot</key>
       <string>base</string>
       <key>Lslash</key>
       <string>base</string>
@@ -594,6 +680,8 @@
       <string>base</string>
       <key>Oacute</key>
       <string>base</string>
+      <key>Obreve</key>
+      <string>base</string>
       <key>Ocircumflex</key>
       <string>base</string>
       <key>Odieresis</key>
@@ -602,7 +690,11 @@
       <string>base</string>
       <key>Ohungarumlaut</key>
       <string>base</string>
+      <key>Omacron</key>
+      <string>base</string>
       <key>Oslash</key>
+      <string>base</string>
+      <key>Oslashacute</key>
       <string>base</string>
       <key>Otilde</key>
       <string>base</string>
@@ -624,7 +716,11 @@
       <string>base</string>
       <key>Scedilla</key>
       <string>base</string>
+      <key>Scircumflex</key>
+      <string>base</string>
       <key>T</key>
+      <string>base</string>
+      <key>Tbar</key>
       <string>base</string>
       <key>Tcaron</key>
       <string>base</string>
@@ -633,6 +729,8 @@
       <key>U</key>
       <string>base</string>
       <key>Uacute</key>
+      <string>base</string>
+      <key>Ubreve</key>
       <string>base</string>
       <key>Ucircumflex</key>
       <string>base</string>
@@ -647,6 +745,8 @@
       <key>Uogonek</key>
       <string>base</string>
       <key>Uring</key>
+      <string>base</string>
+      <key>Utilde</key>
       <string>base</string>
       <key>V</key>
       <string>base</string>
@@ -734,6 +834,8 @@
       <string>base</string>
       <key>ccedilla</key>
       <string>base</string>
+      <key>ccircumflex</key>
+      <string>base</string>
       <key>cdotaccent</key>
       <string>base</string>
       <key>cedilla</key>
@@ -770,6 +872,8 @@
       <string>base</string>
       <key>eacute</key>
       <string>base</string>
+      <key>ebreve</key>
+      <string>base</string>
       <key>ecaron</key>
       <string>base</string>
       <key>ecircumflex</key>
@@ -789,6 +893,8 @@
       <key>emdash</key>
       <string>base</string>
       <key>endash</key>
+      <string>base</string>
+      <key>eng</key>
       <string>base</string>
       <key>eogonek</key>
       <string>base</string>
@@ -810,6 +916,10 @@
       <string>base</string>
       <key>gbreve</key>
       <string>base</string>
+      <key>gcaron</key>
+      <string>base</string>
+      <key>gcircumflex</key>
+      <string>base</string>
       <key>gdotaccent</key>
       <string>base</string>
       <key>germandbls</key>
@@ -830,6 +940,8 @@
       <string>base</string>
       <key>hbar</key>
       <string>base</string>
+      <key>hcircumflex</key>
+      <string>base</string>
       <key>hungarumlaut</key>
       <string>base</string>
       <key>hyphen</key>
@@ -838,17 +950,25 @@
       <string>base</string>
       <key>iacute</key>
       <string>base</string>
+      <key>ibreve</key>
+      <string>base</string>
       <key>icircumflex</key>
       <string>base</string>
       <key>idieresis</key>
       <string>base</string>
       <key>igrave</key>
       <string>base</string>
+      <key>ij</key>
+      <string>base</string>
       <key>imacron</key>
       <string>base</string>
       <key>iogonek</key>
       <string>base</string>
+      <key>itilde</key>
+      <string>base</string>
       <key>j</key>
+      <string>base</string>
+      <key>jcircumflex</key>
       <string>base</string>
       <key>k</key>
       <string>base</string>
@@ -858,7 +978,11 @@
       <string>base</string>
       <key>lcaron</key>
       <string>base</string>
+      <key>ldot</key>
+      <string>base</string>
       <key>less</key>
+      <string>base</string>
+      <key>longs</key>
       <string>base</string>
       <key>lslash</key>
       <string>base</string>
@@ -884,6 +1008,8 @@
       <string>base</string>
       <key>oacute</key>
       <string>base</string>
+      <key>obreve</key>
+      <string>base</string>
       <key>ocircumflex</key>
       <string>base</string>
       <key>odieresis</key>
@@ -896,6 +1022,8 @@
       <string>base</string>
       <key>ohungarumlaut</key>
       <string>base</string>
+      <key>omacron</key>
+      <string>base</string>
       <key>one</key>
       <string>base</string>
       <key>ordfeminine</key>
@@ -903,6 +1031,8 @@
       <key>ordmasculine</key>
       <string>base</string>
       <key>oslash</key>
+      <string>base</string>
+      <key>oslashacute</key>
       <string>base</string>
       <key>otilde</key>
       <string>base</string>
@@ -962,6 +1092,8 @@
       <string>base</string>
       <key>scedilla</key>
       <string>base</string>
+      <key>scircumflex</key>
+      <string>base</string>
       <key>section</key>
       <string>base</string>
       <key>semicolon</key>
@@ -975,6 +1107,8 @@
       <key>sterling</key>
       <string>base</string>
       <key>t</key>
+      <string>base</string>
+      <key>tbar</key>
       <string>base</string>
       <key>tcaron</key>
       <string>base</string>
@@ -991,6 +1125,8 @@
       <key>u</key>
       <string>base</string>
       <key>uacute</key>
+      <string>base</string>
+      <key>ubreve</key>
       <string>base</string>
       <key>ucircumflex</key>
       <string>base</string>
@@ -1020,6 +1156,36 @@
       <string>base</string>
       <key>uni0146</key>
       <string>base</string>
+      <key>uni0156</key>
+      <string>base</string>
+      <key>uni0157</key>
+      <string>base</string>
+      <key>uni0162</key>
+      <string>base</string>
+      <key>uni0163</key>
+      <string>base</string>
+      <key>uni01B7</key>
+      <string>base</string>
+      <key>uni01CD</key>
+      <string>base</string>
+      <key>uni01CE</key>
+      <string>base</string>
+      <key>uni01D3</key>
+      <string>base</string>
+      <key>uni01D4</key>
+      <string>base</string>
+      <key>uni01E4</key>
+      <string>base</string>
+      <key>uni01E5</key>
+      <string>base</string>
+      <key>uni01E8</key>
+      <string>base</string>
+      <key>uni01E9</key>
+      <string>base</string>
+      <key>uni01EE</key>
+      <string>base</string>
+      <key>uni01EF</key>
+      <string>base</string>
       <key>uni0218</key>
       <string>base</string>
       <key>uni0219</key>
@@ -1028,7 +1194,15 @@
       <string>base</string>
       <key>uni021B</key>
       <string>base</string>
+      <key>uni021E</key>
+      <string>base</string>
+      <key>uni021F</key>
+      <string>base</string>
       <key>uni0237</key>
+      <string>base</string>
+      <key>uni0292</key>
+      <string>base</string>
+      <key>uni02BB</key>
       <string>base</string>
       <key>uni0300</key>
       <string>mark</string>
@@ -1374,15 +1548,27 @@
       <string>base</string>
       <key>uni1E9E</key>
       <string>base</string>
+      <key>uni1EBC</key>
+      <string>base</string>
+      <key>uni1EBD</key>
+      <string>base</string>
       <key>uni1EF2</key>
       <string>base</string>
       <key>uni1EF3</key>
       <string>base</string>
+      <key>uni2028</key>
+      <string>base</string>
+      <key>uni2029</key>
+      <string>base</string>
       <key>uni2212</key>
+      <string>base</string>
+      <key>uni25CC</key>
       <string>base</string>
       <key>uogonek</key>
       <string>base</string>
       <key>uring</key>
+      <string>base</string>
+      <key>utilde</key>
       <string>base</string>
       <key>v</key>
       <string>base</string>
@@ -1412,6 +1598,19 @@
       <string>base</string>
       <key>zero</key>
       <string>base</string>
+    </dict>
+    <key>public.openTypeMeta</key>
+    <dict>
+      <key>dlng</key>
+      <array>
+        <string>Arab</string>
+        <string>Latn</string>
+      </array>
+      <key>slng</key>
+      <array>
+        <string>Arab</string>
+        <string>Latn</string>
+      </array>
     </dict>
   </dict>
 </plist>

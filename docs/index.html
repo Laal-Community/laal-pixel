@@ -146,7 +146,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="eyebrow">لعل کامیونیتی · نسخهٔ ۰.۲.۰</div>
+  <div class="eyebrow">لعل کامیونیتی · نسخهٔ ۱.۰</div>
   <div class="mark">لعل پیکسل</div>
   <h1 class="cursor">فونت پیکسلی فارسی و دری، با حروف چسبیده و لاتین</h1>
   <p class="lead">برای بازی، پیکسل‌آرت، استیکر و رابط‌های رترو. هر حرف روی شبکهٔ ۱۲ پیکسل کشیده شده و شکل اول، وسط، آخر و تنهایش را خودش می‌شناسد. رایگان و آزاد.</p>
@@ -157,8 +157,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   </div>
   <div class="meta">
     <div><b>۱۲</b><span>پیکسل، شبکهٔ هر حرف</span></div>
-    <div><b>۲۵۱</b><span>گلیف، فارسی و لاتین</span></div>
-    <div><b>۵</b><span>کیلوبایت در وب (WOFF2)</span></div>
+    <div><b>۵۳۳</b><span>گلیف، فارسی و لاتین</span></div>
+    <div><b>۱۰</b><span>کیلوبایت در وب (WOFF2)</span></div>
     <div><b>آزاد</b><span>مجوز OFL، حتی تجاری</span></div>
   </div>
 </div></header>
@@ -207,7 +207,7 @@ Level 2 - Score 9870 - Press START</textarea>
     <div class="card"><h3>در سایت</h3><p>این را در CSS بگذار:</p>
 <pre class="ltr" id="css">@font-face {
   font-family: "Laal Pixel";
-  src: url("https://cdn.jsdelivr.net/gh/Laal-Community/laal-pixel@v0.2.0/fonts/LaalPixel-Regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/Laal-Community/laal-pixel@v1.0.0/fonts/webfonts/LaalPixel-Regular.woff2") format("woff2");
 }
 .pixel {
   font-family: "Laal Pixel";
@@ -226,14 +226,14 @@ Level 2 - Score 9870 - Press START</textarea>
   <div class="head"><div><div class="num">۰۶ / مسیر</div><h2>چه دارد، چه نه</h2></div><p>این نسخهٔ اول است. پیشنهاد و اصلاح شکل حروف در گیت‌هاب خوش‌آمد است.</p></div>
   <div class="cards">
     <div class="card"><h3>حالا</h3><ul class="list">
-      <li>۳۲ حرف فارسی با چهار شکل</li><li>أ ؤ ئ ء ة ۀ و همزهٔ روی «ه»</li><li>اعداد فارسی و ، ؛ ؟ « »</li><li>حروف لاتین، اعداد انگلیسی و نشانه‌های کیبورد</li><li>نیم‌فاصله</li></ul></div>
+      <li>۳۲ حرف فارسی با چهار شکل</li><li>أ ؤ ئ ء ة ۀ و همزهٔ روی «ه»</li><li>اعداد فارسی و ، ؛ ؟ « »</li><li>حروف لاتین با اعراب اروپایی (GF Latin Core)، اعداد و نشانه‌ها</li><li>نیم‌فاصله</li></ul></div>
     <div class="card"><h3>بعداً</h3><ul class="list todo">
       <li>لیگاتور «لا» و کشیده</li><li>حرکت‌ها (ـَ ـِ ـُ)</li><li>حروف پشتو و اردو</li><li>اندازهٔ ۸ پیکسل و خروجی BMFont</li></ul></div>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  <span>لعل پیکسل ۰.۲.۰ · ساخت لعل کامیونیتی · مجوز SIL Open Font License 1.1</span>
+  <span>لعل پیکسل ۱.۰ · ساخت لعل کامیونیتی · مجوز SIL Open Font License 1.1</span>
   <span>فقط با HarfBuzz آزموده شده (مرورگرهای کروم و فایرفاکس، اندروید). شکل حروف با کمک هوش مصنوعی کشیده شده است.</span>
 </div></footer>
 
@@ -255,7 +255,7 @@ const dual = 'بپتثجچحخسشصضطظعغفقکگلمنهی';
 const sets = {
   letters: [...'اآبپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی'],
   extra: [...'أؤئءةۀكي'],
-  latin: [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'],
+  latin: [...'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÁÂÄÅÆÇÉÊËÍÑÓÖØŒÚÜßàáâäåæçéêëíñóöøœúüčďěğıłńřşšťůžŁŻ'],
   marks: [...'۰۱۲۳۴۵۶۷۸۹0123456789،؛؟?!.,:;-«»()[]{}<>@#$%&*+=/\\|"\'^_`~'],
 };
 const joining = c => dual.includes(c) || 'ئكي'.includes(c);

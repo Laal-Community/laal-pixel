@@ -1,4 +1,4 @@
-# لعل پیکسل · Laal Pixel (0.2.0)
+# لعل پیکسل · Laal Pixel (1.0)
 
 فونت پیکسلی فارسی و دری با حروف چسبیده (شکل‌های اول، وسط، آخر و تنها از راه OpenType).
 
@@ -10,23 +10,24 @@
 ```css
 @font-face {
   font-family: "Laal Pixel";
-  src: url("https://cdn.jsdelivr.net/gh/Laal-Community/laal-pixel@v0.2.0/fonts/LaalPixel-Regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/Laal-Community/laal-pixel@v1.0.0/fonts/webfonts/LaalPixel-Regular.woff2") format("woff2");
 }
 ```
 اندازه را ۱۲ پیکسل یا مضربش بگذارید.
 
 - شبکهٔ ۱۲ پیکسل؛ تیز در ۱۲، ۲۴، ۳۶ و ۴۸ پیکسل
-- حروف لاتین A تا Z و a تا z، اعداد 0 تا 9 و همهٔ نشانه‌های کیبورد (ASCII)
+- لاتین کامل GF Latin Core: حروف با اعراب زبان‌های اروپایی، اعداد و نشانه‌ها
 - ۳۲ حرف فارسی + أ ؤ ئ ء ة ۀ، همزهٔ روی «ه»، ك و ي عربی، اعداد فارسی، ، ؛ ؟ ! . : - « » ( )
 - مجوز: SIL Open Font License 1.1
 
 ## ساخت
+سورس اصلی نقشه‌های پیکسلی در `sources/glyphs.py`، `sources/latin.py` و `sources/latin_ext.py` است. `sources/build_ufo.py` آن‌ها را به UFO تبدیل می‌کند (پیکسل‌ها در یک طرح یکپارچه ادغام می‌شوند) و ساخت با ابزار استاندارد گوگل فونت است:
 ```
-pip install fonttools brotli
-python3 build.py        # fonts/LaalPixel-Regular.ttf
-python3 specimen.py     # specimen.png
+pip install -r requirements.txt
+python sources/build_ufo.py
+gftools builder sources/config.yaml   # fonts/ttf و fonts/webfonts
 ```
-شکل حروف در `glyphs.py` به صورت نقشهٔ `#` و `.` است.
+هر push در GitHub Actions فونت را می‌سازد و با Fontspector (پروفایل googlefonts) آزمایش می‌کند.
 
 ## محدودیت‌های این نسخه
 - لیگاتور «لا»، حرکت‌ها (ـَ ـِ ـُ)، کشیده و حروف پشتو هنوز نیست.

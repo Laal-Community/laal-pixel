@@ -18,16 +18,18 @@ from glyphs import SK, LETTERS, MARKS  # noqa: E402
 from latin import LATIN  # noqa: E402
 from latin_ext import EXT, COMBINING, combining_rows  # noqa: E402
 
-VERSION = (0, 300)       # 0.3.0
+VERSION = (1, 0)         # 1.000 (Google Fonts needs >= 1.000)
 PX = 100                 # units per pixel
 UPM = 12 * PX
 BASE_ROW = 8             # row that sits on the baseline
-ASC, DESC = 1100, -300   # rows -2 .. 11
+ASC, DESC = 1200, -300   # rows -3 .. 11 (GF: total >= 120% of UPM)
 REPO = "https://github.com/Laal-Community/laal-pixel"
 
 
 # ---------------------------------------------------------------- bitmaps
 def grid(rows):
+    if not rows:
+        return set(), 3
     w = max(len(s) for s in rows.values())
     return {(r, c) for r, s in rows.items() for c, ch in enumerate(s) if ch == "#"}, w
 
@@ -112,6 +114,9 @@ def trace(cells, dx):
 
 def draw(glyph, cells, width, lpad):
     pen = glyph.getPen()
+    if not cells:
+        glyph.width = 0
+        return
     for contour in trace(cells, lpad):
         pen.moveTo(contour[0])
         for p in contour[1:]:
@@ -194,7 +199,11 @@ def main():
         fea.append(f"feature {feat} {{")
         fea += [f"    sub {a} by {b};" for a, b in pairs]
         fea.append(f"}} {feat};")
+    top = [n for n, cp in ((f"uni{c:04X}", c) for c in COMBINING) if cp not in (0x0326, 0x0327, 0x0328)]
+    fea += ["", "@SoftDotted = [i j];", "@Dotless = [dotlessi uni0237];", "@TopMarks = [%s];" % " ".join(top),
+            "feature ccmp {", "    sub @SoftDotted' @TopMarks by @Dotless;", "} ccmp;"]
     ufo.features.text = "\n".join(fea) + "\n"
+    ufo.lib["public.openTypeMeta"] = {"dlng": ["Arab", "Latn"], "slng": ["Arab", "Latn"]}
     ufo.lib["public.glyphOrder"] = order
     ufo.lib["public.openTypeCategories"] = cats
 

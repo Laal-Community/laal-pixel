@@ -36,6 +36,8 @@
     <string>C_caron.glif</string>
     <key>Ccedilla</key>
     <string>C_cedilla.glif</string>
+    <key>Ccircumflex</key>
+    <string>C_circumflex.glif</string>
     <key>Cdotaccent</key>
     <string>C_dotaccent.glif</string>
     <key>D</key>
@@ -48,6 +50,8 @@
     <string>E_.glif</string>
     <key>Eacute</key>
     <string>E_acute.glif</string>
+    <key>Ebreve</key>
+    <string>E_breve.glif</string>
     <key>Ecaron</key>
     <string>E_caron.glif</string>
     <key>Ecircumflex</key>
@@ -60,6 +64,8 @@
     <string>E_grave.glif</string>
     <key>Emacron</key>
     <string>E_macron.glif</string>
+    <key>Eng</key>
+    <string>E_ng.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
     <key>Eth</key>
@@ -72,16 +78,26 @@
     <string>G_.glif</string>
     <key>Gbreve</key>
     <string>G_breve.glif</string>
+    <key>Gcaron</key>
+    <string>G_caron.glif</string>
+    <key>Gcircumflex</key>
+    <string>G_circumflex.glif</string>
     <key>Gdotaccent</key>
     <string>G_dotaccent.glif</string>
     <key>H</key>
     <string>H_.glif</string>
     <key>Hbar</key>
     <string>H_bar.glif</string>
+    <key>Hcircumflex</key>
+    <string>H_circumflex.glif</string>
     <key>I</key>
     <string>I_.glif</string>
+    <key>IJ</key>
+    <string>I_J_.glif</string>
     <key>Iacute</key>
     <string>I_acute.glif</string>
+    <key>Ibreve</key>
+    <string>I_breve.glif</string>
     <key>Icircumflex</key>
     <string>I_circumflex.glif</string>
     <key>Idieresis</key>
@@ -94,14 +110,22 @@
     <string>I_macron.glif</string>
     <key>Iogonek</key>
     <string>I_ogonek.glif</string>
+    <key>Itilde</key>
+    <string>I_tilde.glif</string>
     <key>J</key>
     <string>J_.glif</string>
+    <key>Jcircumflex</key>
+    <string>J_circumflex.glif</string>
     <key>K</key>
     <string>K_.glif</string>
     <key>L</key>
     <string>L_.glif</string>
     <key>Lacute</key>
     <string>L_acute.glif</string>
+    <key>Lcaron</key>
+    <string>L_caron.glif</string>
+    <key>Ldot</key>
+    <string>L_dot.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
     <key>M</key>
@@ -120,6 +144,8 @@
     <string>O_E_.glif</string>
     <key>Oacute</key>
     <string>O_acute.glif</string>
+    <key>Obreve</key>
+    <string>O_breve.glif</string>
     <key>Ocircumflex</key>
     <string>O_circumflex.glif</string>
     <key>Odieresis</key>
@@ -128,8 +154,12 @@
     <string>O_grave.glif</string>
     <key>Ohungarumlaut</key>
     <string>O_hungarumlaut.glif</string>
+    <key>Omacron</key>
+    <string>O_macron.glif</string>
     <key>Oslash</key>
     <string>O_slash.glif</string>
+    <key>Oslashacute</key>
+    <string>O_slashacute.glif</string>
     <key>Otilde</key>
     <string>O_tilde.glif</string>
     <key>P</key>
@@ -150,8 +180,12 @@
     <string>S_caron.glif</string>
     <key>Scedilla</key>
     <string>S_cedilla.glif</string>
+    <key>Scircumflex</key>
+    <string>S_circumflex.glif</string>
     <key>T</key>
     <string>T_.glif</string>
+    <key>Tbar</key>
+    <string>T_bar.glif</string>
     <key>Tcaron</key>
     <string>T_caron.glif</string>
     <key>Thorn</key>
@@ -160,6 +194,8 @@
     <string>U_.glif</string>
     <key>Uacute</key>
     <string>U_acute.glif</string>
+    <key>Ubreve</key>
+    <string>U_breve.glif</string>
     <key>Ucircumflex</key>
     <string>U_circumflex.glif</string>
     <key>Udieresis</key>
@@ -174,6 +210,8 @@
     <string>U_ogonek.glif</string>
     <key>Uring</key>
     <string>U_ring.glif</string>
+    <key>Utilde</key>
+    <string>U_tilde.glif</string>
     <key>V</key>
     <string>V_.glif</string>
     <key>W</key>
@@ -260,6 +298,8 @@
     <string>ccaron.glif</string>
     <key>ccedilla</key>
     <string>ccedilla.glif</string>
+    <key>ccircumflex</key>
+    <string>ccircumflex.glif</string>
     <key>cdotaccent</key>
     <string>cdotaccent.glif</string>
     <key>cedilla</key>
@@ -296,6 +336,8 @@
     <string>e.glif</string>
     <key>eacute</key>
     <string>eacute.glif</string>
+    <key>ebreve</key>
+    <string>ebreve.glif</string>
     <key>ecaron</key>
     <string>ecaron.glif</string>
     <key>ecircumflex</key>
@@ -316,6 +358,8 @@
     <string>emdash.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>eng</key>
+    <string>eng.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
     <key>equal</key>
@@ -336,6 +380,10 @@
     <string>g.glif</string>
     <key>gbreve</key>
     <string>gbreve.glif</string>
+    <key>gcaron</key>
+    <string>gcaron.glif</string>
+    <key>gcircumflex</key>
+    <string>gcircumflex.glif</string>
     <key>gdotaccent</key>
     <string>gdotaccent.glif</string>
     <key>germandbls</key>
@@ -356,6 +404,8 @@
     <string>h.glif</string>
     <key>hbar</key>
     <string>hbar.glif</string>
+    <key>hcircumflex</key>
+    <string>hcircumflex.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hyphen</key>
@@ -364,18 +414,26 @@
     <string>i.glif</string>
     <key>iacute</key>
     <string>iacute.glif</string>
+    <key>ibreve</key>
+    <string>ibreve.glif</string>
     <key>icircumflex</key>
     <string>icircumflex.glif</string>
     <key>idieresis</key>
     <string>idieresis.glif</string>
     <key>igrave</key>
     <string>igrave.glif</string>
+    <key>ij</key>
+    <string>ij.glif</string>
     <key>imacron</key>
     <string>imacron.glif</string>
     <key>iogonek</key>
     <string>iogonek.glif</string>
+    <key>itilde</key>
+    <string>itilde.glif</string>
     <key>j</key>
     <string>j.glif</string>
+    <key>jcircumflex</key>
+    <string>jcircumflex.glif</string>
     <key>k</key>
     <string>k.glif</string>
     <key>l</key>
@@ -384,8 +442,12 @@
     <string>lacute.glif</string>
     <key>lcaron</key>
     <string>lcaron.glif</string>
+    <key>ldot</key>
+    <string>ldot.glif</string>
     <key>less</key>
     <string>less.glif</string>
+    <key>longs</key>
+    <string>longs.glif</string>
     <key>lslash</key>
     <string>lslash.glif</string>
     <key>m</key>
@@ -410,6 +472,8 @@
     <string>o.glif</string>
     <key>oacute</key>
     <string>oacute.glif</string>
+    <key>obreve</key>
+    <string>obreve.glif</string>
     <key>ocircumflex</key>
     <string>ocircumflex.glif</string>
     <key>odieresis</key>
@@ -422,6 +486,8 @@
     <string>ograve.glif</string>
     <key>ohungarumlaut</key>
     <string>ohungarumlaut.glif</string>
+    <key>omacron</key>
+    <string>omacron.glif</string>
     <key>one</key>
     <string>one.glif</string>
     <key>ordfeminine</key>
@@ -430,6 +496,8 @@
     <string>ordmasculine.glif</string>
     <key>oslash</key>
     <string>oslash.glif</string>
+    <key>oslashacute</key>
+    <string>oslashacute.glif</string>
     <key>otilde</key>
     <string>otilde.glif</string>
     <key>p</key>
@@ -488,6 +556,8 @@
     <string>scaron.glif</string>
     <key>scedilla</key>
     <string>scedilla.glif</string>
+    <key>scircumflex</key>
+    <string>scircumflex.glif</string>
     <key>section</key>
     <string>section.glif</string>
     <key>semicolon</key>
@@ -504,6 +574,8 @@
     <string>sterling.glif</string>
     <key>t</key>
     <string>t.glif</string>
+    <key>tbar</key>
+    <string>tbar.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
     <key>thorn</key>
@@ -520,6 +592,8 @@
     <string>u.glif</string>
     <key>uacute</key>
     <string>uacute.glif</string>
+    <key>ubreve</key>
+    <string>ubreve.glif</string>
     <key>ucircumflex</key>
     <string>ucircumflex.glif</string>
     <key>udieresis</key>
@@ -548,6 +622,36 @@
     <string>uni0145.glif</string>
     <key>uni0146</key>
     <string>uni0146.glif</string>
+    <key>uni0156</key>
+    <string>uni0156.glif</string>
+    <key>uni0157</key>
+    <string>uni0157.glif</string>
+    <key>uni0162</key>
+    <string>uni0162.glif</string>
+    <key>uni0163</key>
+    <string>uni0163.glif</string>
+    <key>uni01B7</key>
+    <string>uni01B_7.glif</string>
+    <key>uni01CD</key>
+    <string>uni01C_D_.glif</string>
+    <key>uni01CE</key>
+    <string>uni01C_E_.glif</string>
+    <key>uni01D3</key>
+    <string>uni01D_3.glif</string>
+    <key>uni01D4</key>
+    <string>uni01D_4.glif</string>
+    <key>uni01E4</key>
+    <string>uni01E_4.glif</string>
+    <key>uni01E5</key>
+    <string>uni01E_5.glif</string>
+    <key>uni01E8</key>
+    <string>uni01E_8.glif</string>
+    <key>uni01E9</key>
+    <string>uni01E_9.glif</string>
+    <key>uni01EE</key>
+    <string>uni01E_E_.glif</string>
+    <key>uni01EF</key>
+    <string>uni01E_F_.glif</string>
     <key>uni0218</key>
     <string>uni0218.glif</string>
     <key>uni0219</key>
@@ -556,8 +660,16 @@
     <string>uni021A_.glif</string>
     <key>uni021B</key>
     <string>uni021B_.glif</string>
+    <key>uni021E</key>
+    <string>uni021E_.glif</string>
+    <key>uni021F</key>
+    <string>uni021F_.glif</string>
     <key>uni0237</key>
     <string>uni0237.glif</string>
+    <key>uni0292</key>
+    <string>uni0292.glif</string>
+    <key>uni02BB</key>
+    <string>uni02B_B_.glif</string>
     <key>uni0300</key>
     <string>uni0300.glif</string>
     <key>uni0301</key>
@@ -902,6 +1014,10 @@
     <string>uni1E_85.glif</string>
     <key>uni1E9E</key>
     <string>uni1E_9E_.glif</string>
+    <key>uni1EBC</key>
+    <string>uni1E_B_C_.glif</string>
+    <key>uni1EBD</key>
+    <string>uni1E_B_D_.glif</string>
     <key>uni1EF2</key>
     <string>uni1E_F_2.glif</string>
     <key>uni1EF3</key>
@@ -910,12 +1026,20 @@
     <string>uni200C_.glif</string>
     <key>uni200D</key>
     <string>uni200D_.glif</string>
+    <key>uni2028</key>
+    <string>uni2028.glif</string>
+    <key>uni2029</key>
+    <string>uni2029.glif</string>
     <key>uni2212</key>
     <string>uni2212.glif</string>
+    <key>uni25CC</key>
+    <string>uni25C_C_.glif</string>
     <key>uogonek</key>
     <string>uogonek.glif</string>
     <key>uring</key>
     <string>uring.glif</string>
+    <key>utilde</key>
+    <string>utilde.glif</string>
     <key>v</key>
     <string>v.glif</string>
     <key>w</key>

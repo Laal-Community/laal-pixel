@@ -6,3 +6,4 @@ buildStatic: true
 buildOTF: false
 buildWebfont: true
 outputDir: "../fonts"
+autohintTTF: false
